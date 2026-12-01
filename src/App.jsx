@@ -7,6 +7,7 @@ import { systemTheme } from './utils.js';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import Home from './pages/Home.jsx';
+import ProductsPage from './pages/ProductsPage.jsx';
 import NotFound from './pages/NotFound.jsx';
 import './App.css';
 
@@ -71,6 +72,7 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/products" element={<ProductsPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
