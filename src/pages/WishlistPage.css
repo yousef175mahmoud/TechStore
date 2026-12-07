@@ -1,0 +1,15 @@
+/* Styles for pages/WishlistPage.jsx */
+
+.wishlist-section {
+  padding-top: 20px;
+  padding-bottom: 70px;
+}
+.wishlist-section .product-photo {
+  height: 250px;
+}
+@media (max-width: 720px) {
+  .wishlist-section {
+    padding-top: 8px;
+    padding-bottom: 48px;
+  }
+}
