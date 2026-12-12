@@ -1,0 +1,163 @@
+/* Styles for pages/ContactPage.jsx */
+
+.contact-info h2 {
+  font: 500 36px/1.18 var(--display);
+  letter-spacing: -0.055em;
+  margin: 10px 0 0;
+}
+.contact-info h2 em {
+  font: italic 500 1em var(--serif);
+  color: #81927c;
+  letter-spacing: -0.045em;
+}
+.contact-top {
+  padding-bottom: 37px;
+}
+.contact-section {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 90px;
+  padding-top: 20px;
+  padding-bottom: 86px;
+}
+.contact-info {
+  padding-top: 14px;
+}
+.contact-info h2 {
+  font-size: 32px;
+  margin: 14px 0;
+}
+.contact-info > p {
+  max-width: 330px;
+  color: #7c837a;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 27px;
+}
+.contact-detail {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 17px 0;
+  color: #888e85;
+  font-size: 12px;
+  letter-spacing: 0.09em;
+}
+.contact-icon {
+  width: 33px;
+  height: 33px;
+  background: #e9ede5;
+  color: #71836c;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+.contact-detail a,
+.contact-detail small {
+  display: block;
+  color: #39433b;
+  font-size: 13px;
+  letter-spacing: 0;
+  margin-top: 4px;
+}
+.contact-detail small {
+  color: #717970;
+}
+.contact-form-wrap {
+  background: #efefe9;
+  padding: 30px;
+}
+.contact-form-wrap form > .eyebrow {
+  display: block;
+  margin-bottom: 20px;
+}
+.contact-form-wrap .btn {
+  margin-top: 20px;
+}
+.privacy-note {
+  margin-left: 12px;
+  color: #969b92;
+  font-size: 12px;
+}
+.form-success {
+  text-align: center;
+  padding: 50px 10px;
+}
+.form-success > span {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e1ebda;
+  color: #647961;
+  display: grid;
+  place-items: center;
+  margin: auto;
+}
+.form-success h3 {
+  font: 500 20px var(--display);
+  margin: 17px 0 6px;
+}
+.form-success p {
+  color: #81867e;
+  font-size: 13px;
+}
+.form-success .text-link {
+  margin: auto;
+}
+.contact-form-wrap select {
+  appearance: auto;
+}
+@media (max-width: 1000px) {
+  .contact-section {
+    gap: 42px;
+  }
+}
+@media (max-width: 720px) {
+  .contact-section {
+    padding: 8px 20px 55px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .contact-info h2 {
+    font-size: 29px;
+  }
+  .contact-form-wrap {
+    padding: 22px 17px;
+  }
+  .contact-detail {
+    margin: 13px 0;
+  }
+  .privacy-note {
+    display: block;
+    margin: 12px 0 0;
+  }
+}
+
+/* ---------- Dark mode ---------- */
+
+[data-theme='dark'] .contact-info > p {
+  color: #989c98;
+}
+
+[data-theme='dark'] .contact-icon {
+  background: #292b27;
+  color: #9ba499;
+}
+
+[data-theme='dark'] .contact-detail a,
+[data-theme='dark'] .contact-detail small {
+  color: #c4cac5;
+}
+
+[data-theme='dark'] .contact-detail small {
+  color: #9fa39f;
+}
+
+[data-theme='dark'] .contact-form-wrap {
+  background: #282825;
+}
+
+[data-theme='dark'] .form-success > span {
+  background: #2d312a;
+  color: #a2aca0;
+}
