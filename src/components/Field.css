@@ -1,0 +1,66 @@
+/* Styles for components/Field.jsx */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.form-field.wide {
+  grid-column: 1/-1;
+}
+.form-field > span {
+  font-size: 12px;
+  color: #626b62;
+}
+.form-field input,
+.form-field select,
+.form-field textarea {
+  min-width: 0;
+  width: 100%;
+  height: 42px;
+  background: #fff;
+  border: 1px solid #e2e3dc;
+  padding: 0 11px;
+  outline: none;
+  font-size: 13px;
+  color: #29312b;
+}
+.form-field textarea {
+  height: auto;
+  padding: 11px;
+  resize: vertical;
+}
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #9eb099;
+}
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #a8ada4;
+}
+.field-error {
+  font-size: 12px;
+  color: #b9504a;
+}
+@media (max-width: 720px) {
+  .form-field input,
+  .form-field select {
+    height: 40px;
+  }
+}
+
+/* ---------- Dark mode ---------- */
+
+[data-theme='dark'] .form-field > span {
+  color: #a8ada8;
+}
+
+[data-theme='dark'] .form-field input,
+[data-theme='dark'] .form-field select,
+[data-theme='dark'] .form-field textarea {
+  background: #1a1a1a;
+  border: 1px solid #3a3b37;
+  color: #d0d5d2;
+}

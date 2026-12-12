@@ -10,6 +10,7 @@ import Home from './pages/Home.jsx';
 import ProductsPage from './pages/ProductsPage.jsx';
 import ProductPage from './pages/ProductPage.jsx';
 import CartPage from './pages/CartPage.jsx';
+import CheckoutPage from './pages/CheckoutPage.jsx';
 import WishlistPage from './pages/WishlistPage.jsx';
 import NotFound from './pages/NotFound.jsx';
 import './App.css';
@@ -79,6 +80,7 @@ function App() {
           <Route path="/products/:id" element={<ProductPage />} />
           <Route path="/wishlist" element={<WishlistPage />} />
           <Route path="/cart" element={<CartPage />} />
+          <Route path="/checkout" element={<CheckoutPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
